@@ -14,3 +14,8 @@ const fs = require('fs');
     console.table(rows); // Displays database rows in a clean table format
     process.exit(0);
     })();
+
+
+
+// This comment was made using the dev branch
+    // This edit was made with the other branch
